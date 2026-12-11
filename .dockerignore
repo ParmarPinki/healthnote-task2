@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+.venv
+.runtime
+.pnpm-store
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+output
+docs
